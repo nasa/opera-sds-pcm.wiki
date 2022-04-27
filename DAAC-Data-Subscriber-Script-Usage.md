@@ -67,14 +67,14 @@ Due to an issue with parsing arguments, to use this command, please use the -b="
 
 **Example Query**
 
-_python3 daac_data_subscriber.py -m 60 -c HLSL30 -s opera-dev-isl-fwd-mplotkin -e L30_
+`python3 daac_data_subscriber.py -m 60 -c HLSL30 -s opera-dev-isl-fwd-mplotkin -e L30`
 
 
 This will query the HLSS30 collection for files from the previous hour corresponding to L30 and upload the results to s3 bucket opera-dev-isl-fwd-mplotkin.
 
 
 
-_python3 daac_data_subscriber.py -sd 2022-03-27T01:00:00Z -ed 2022-03-27T02:00:00Z -c HLSL30 -s opera-dev-isl-fwd-mplotkin -e L30_
+`python3 daac_data_subscriber.py -sd 2022-03-27T01:00:00Z -ed 2022-03-27T02:00:00Z -c HLSL30 -s opera-dev-isl-fwd-mplotkin -e L30`
 
 This will query the HLSS30 collection for files from 2022-03-27T01:00:00 to 2022-03-27T02:00:00 to s3 bucket opera-dev-isl-fwd-mplotkin
 
